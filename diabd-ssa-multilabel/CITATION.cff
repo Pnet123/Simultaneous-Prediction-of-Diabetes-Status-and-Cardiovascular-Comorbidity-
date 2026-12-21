@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the dataset."
+title: "diabd-ssa: SSA-SMOTE multi-label classification of recorded diabetes status and cardiovascular comorbidity"
+version: 1.1.0
+license: MIT
+repository-code: "[GitHub URL]"
+doi: "[Zenodo DOI]"
+authors:
+  - family-names: Abikoye
+    given-names: Oluwakemi Christiana
+  - family-names: Awotunde
+    given-names: Joseph Bamidele
+  - family-names: Folorunso
+    given-names: Sakinat Oluwabukonla
+  - family-names: Usman-Hamza
+    given-names: Fatimah Enehezei
+  - family-names: Abdulraheem
+    given-names: Muyideen
+  - family-names: Adebayo
+    given-names: Paul Olujide
+  - family-names: Oladipo
+    given-names: Idowu Dauda
+  - family-names: Olarinoye
+    given-names: John Kola
+references:
+  - type: article
+    title: "DiaBD: A diabetes dataset for enhanced risk analysis and research in Bangladesh"
+    authors:
+      - family-names: Prama
+        given-names: Tabia Tanzin
+      - family-names: Rahman
+        given-names: Md. Jobayer
+      - family-names: Zaman
+        given-names: Marzia
+      - family-names: Sarker
+        given-names: Farhana
+      - family-names: Mamun
+        given-names: Khondaker A.
+    journal: "Data in Brief"
+    volume: 61
+    start: 111746
+    year: 2025
+    doi: 10.1016/j.dib.2025.111746
